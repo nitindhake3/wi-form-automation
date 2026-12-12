@@ -3,7 +3,7 @@
 Designed specifically for restricted Google Forms requiring Google account authentication (e.g. `@kalvium.community`), automatically submitting your form every **Monday through Friday at 11:00 AM IST** without requiring your laptop to be turned on. GitHub Actions schedules are best-effort and may start late; the weekday schedule triggers once per day, and the workflow can also be started manually.
  
 ---
-  
+   
 ## 👥 How to Set Up This Bot For Yourself (Step-by-Step Guide)
 
 Follow these simple steps to deploy your own automated Google Form submission bot in less than 5 minutes!
